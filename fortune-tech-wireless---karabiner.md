@@ -1,7 +1,6 @@
 # Fortune Tech Wireless
-
-Karabiner 14.12.0
-$HOME/.config/karabiner/karabiner.json
+Karabiner 14.12.0. 
+$HOME/.config/karabiner/karabiner.json. 
 _- Enjoyable/Enjoy2 used previously_
 
 
