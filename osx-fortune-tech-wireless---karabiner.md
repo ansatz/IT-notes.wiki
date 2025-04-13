@@ -26,6 +26,7 @@ each button press shows multiple up3/down3/up3
 ### trouble-shoot
 - updated to 14.13
   - no key-events detected
+  - (restart) multiple up3/down3/up3 events; same as before
   - **after several hours** could not figure out!
 
 ---
