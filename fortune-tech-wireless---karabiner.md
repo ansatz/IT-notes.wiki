@@ -3,7 +3,7 @@ Karabiner 14.12.0.
 $HOME/.config/karabiner/karabiner.json.      
 _ Enjoyable/Enjoy2 used previously_    
 
-- error:
+## error:
 getting Fortune Tech is ignored temporarily until {key_code: 220} pressed again
 -- key codes
 165 fn
@@ -13,7 +13,7 @@ getting Fortune Tech is ignored temporarily until {key_code: 220} pressed again
 [alert](https://karabiner-elements.pqrs.org/docs/manual/misc/ignored-temporarily/)
  
 
-- event viewer   
+## event viewer   
 each button press shows multiple up3/down3/up3
 
 
