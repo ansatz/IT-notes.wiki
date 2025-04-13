@@ -1,4 +1,3 @@
-# Fortune Tech Wireless
 Karabiner 14.12.0.      
 $HOME/.config/karabiner/karabiner.json.      
 _Enjoyable used previously_.      
