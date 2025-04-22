@@ -1,4 +1,4 @@
-The MacBookPro(mbp) is a peripheral device.  Its usage is blender, anki, and reading.  Setup is with Vagrant and Docker- to match the main device.
+The MacBookPro(mbp) is a peripheral device.  Its usage is blender, anki, and reading.  Setup is with Vagrant and Docker- to match the main device (ubuntu).
 
 ### filename-convention, file-tree
 
