@@ -1,6 +1,11 @@
 ### setup
 
-sync 
+Each _dir/ {os, prj, app} has its own Vagrantfile and docker-compose.yml file.
+
+`config.vm.synced_folder "/Users/gobindsingh/vm/ws", "/home/vagrant/ws", create: true`
+`config.vm.synced_folder "/Users/gobindsingh/vm/data", "/home/vagrant/data", create: true`
+
+(Multi-machine, multiple boxes per 1 Vagrantfile is another approach).
 
 ### file-name-convention, file-tree
 
