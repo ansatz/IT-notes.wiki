@@ -19,3 +19,7 @@ Docker driven, with underlying ubuntu-22 minimal/tracked, for easy re-deployment
 Syncing with mbp, such as Anki or Scrivener.  Usage would be either working on mbp and then switch to laptop, or vice-versa.
 
 Backup and archiving
+
+Sandbox either on ubuntu or through docker.
+
+#### how to test?
