@@ -4,6 +4,7 @@ sync
 
 ### file-name-convention, file-tree
 
+```
 [vm]
 vagrant/
 ├─ Vagrantfile
@@ -22,6 +23,7 @@ vm/
 ├─ _flask-app/
 ├─ bak/
 ├─ archive/
+```
 
 ### dotfile
 
