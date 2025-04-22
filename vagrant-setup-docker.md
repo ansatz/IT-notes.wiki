@@ -23,9 +23,12 @@ vagrant/
 │  ├─ prj-data/
 
 [device]
-vm/
-├─ _ubuntu18/
-├─ _flask-app/
+$home/
+├─ vm/
+|  ├─_ubuntu18/
+|  ├─ _flask-app/
+|  ├─ ws/
+|  ├─ data/
 ├─ bak/
 ├─ archive/
 ```
