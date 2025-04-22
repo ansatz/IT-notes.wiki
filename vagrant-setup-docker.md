@@ -32,7 +32,9 @@ vm/
 
 ### dotfile
 
-symbolic link in vagrant requires full path from src dot
+1. git clone
+
+2. symbolic link in vagrant requires full path from src dot
 
 `ln -s /home/vagrant/dotfiles/.bashrc /home/vagrant/.bashrc`
 
