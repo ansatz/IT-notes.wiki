@@ -43,6 +43,13 @@ qqVagrant {xquartz, xhost, display}
 
 // ssh _cmd_ ??
 
+### docker
+
+access docker-compose from another dir:
+
+`docker-compose -f /path/to/dockerfile-compose.yml`
+
+
 
 ### workflow
 
