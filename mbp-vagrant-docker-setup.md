@@ -2,7 +2,9 @@ The MacBookPro(mbp) is a peripheral device.  Its usage is blender, anki, and rea
 
 ### quick documentation-advice
 struct: one sentence per line
+
 concise: active/positive
+
 design: light-weight and flexible, using tests and basic cases
 
 ### filename-convention
