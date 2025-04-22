@@ -53,6 +53,15 @@ qqVagrant {xquartz, xhost, display}
 
 #### docker-compose access dir outside its own:
 
+```
+version: "3.8"
+services:
+  your_service:
+    image: your_image
+    volumes:
+      - /path/on/host:/path/in/container
+```
+
 ### workflow
 
 1. vm -> bak 'current'
