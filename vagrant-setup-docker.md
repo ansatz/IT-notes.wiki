@@ -1,13 +1,6 @@
-### setup
+The MacBookPro(mbp) is a peripheral device.
 
-Each _dir/ {os, prj, app} has its own Vagrantfile and docker-compose.yml file.
-
-`config.vm.synced_folder "/Users/gobindsingh/vm/ws", "/home/vagrant/ws", create: true`
-`config.vm.synced_folder "/Users/gobindsingh/vm/data", "/home/vagrant/data", create: true`
-
-(Multi-machine, multiple boxes per 1 Vagrantfile is another approach).
-
-### file-name-convention, file-tree
+### filename-convention, file-tree
 
 ```
 [vm]
@@ -32,6 +25,22 @@ $home/
 ├─ bak/
 ├─ archive/
 ```
+### workflow
+
+1. vm -> bak 'current'
+
+2. bak -> archive 'classify'
+
+3. sync vm across devices
+
+### Vagrantfile
+
+Each _[dir]/ {os, prj, app} has its own Vagrantfile and docker-compose.yml file.
+
+`config.vm.synced_folder "/Users/gobindsingh/vm/ws", "/home/vagrant/ws", create: true`
+`config.vm.synced_folder "/Users/gobindsingh/vm/data", "/home/vagrant/data", create: true`
+
+(Multi-machine, multiple boxes per 1 Vagrantfile is another approach).
 
 ### dotfile
 
@@ -66,13 +75,7 @@ services:
 ```
 absolute path, outside docker-compose.yml dir
 
-### workflow
 
-1. vm -> bak 'current'
-
-2. bak -> archive 'classify'
-
-3. sync vm across devices
 
 
 ### glossary 
