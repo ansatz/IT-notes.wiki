@@ -61,6 +61,7 @@ services:
     volumes:
       - /path/on/host:/path/in/container
 ```
+absolute path, outside docker-compose.yml dir
 
 ### workflow
 
