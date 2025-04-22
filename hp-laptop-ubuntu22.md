@@ -1,4 +1,4 @@
-HP laptop is the main device running ubuntu22.  It has a **major issue**.  
+HP laptop is the main device running ubuntu22.  It has a **major issue**- runs very slowly. 
 
 ** major issue **
 ### laptop slows down 
@@ -9,3 +9,10 @@ sar, proc, strace
 #### power issue ?
 
 ---
+
+### naming convention
+
+#### workflow
+
+Syncing with mbp, such as Anki or Scrivener.  Usage would be either working on mbp and then switch to laptop, or vice-versa.
+
