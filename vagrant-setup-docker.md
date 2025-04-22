@@ -61,3 +61,8 @@ provide
 
 
 ### src
+[dockerfile ref other dir](https://stackoverflow.com/questions/65594752/docker-compose-how-to-reference-files-in-other-directories)
+
+[ docker docs](https://docs.docker.com/reference/compose-file/services/)
+
+
