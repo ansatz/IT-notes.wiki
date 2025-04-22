@@ -17,7 +17,7 @@ vagrant/
 /home/vagrant/
 ├─ data/
 │  ├─ dotfiles/
-│  ├─ docker files/
+│  ├─ dockerfiles/
 ├─ ws/
 │  ├─ prj-archive/
 │  ├─ prj-data/
@@ -47,11 +47,11 @@ qqVagrant {xquartz, xhost, display}
 
 ### docker
 
-access docker-compose from another dir:
+#### access docker-compose from another dir:
 
 `docker-compose -f /path/to/dockerfile-compose.yml`
 
-
+#### docker-compose access dir outside its own:
 
 ### workflow
 
