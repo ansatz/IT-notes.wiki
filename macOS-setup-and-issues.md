@@ -5,7 +5,7 @@ Copyright (C) 2007 Free Software Foundation, Inc.
     
 https://itnext.io/upgrading-bash-on-macos-7138bd1066ba
     
-
+- karabiner elements dongle
 - launch programs in workspace-windows
 - focus on hover
-- 
+- fan control
