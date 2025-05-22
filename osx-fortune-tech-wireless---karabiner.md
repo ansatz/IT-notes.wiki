@@ -6,11 +6,13 @@ _Enjoyable used previously_.
 
 ### alert:
 `Fortune Tech is ignored temporarily until {key_code: 220} pressed again`
+
 -- key codes
 165 fn
 174 audio incr/decr
 220 backslash
-- device sends unintended key up events regardless..
+
+-- device sends unintended key up events regardless..
 [alert](https://karabiner-elements.pqrs.org/docs/manual/misc/ignored-temporarily/)
 
 ### log
@@ -29,10 +31,24 @@ each button press shows multiple up3/down3/up3
   - (restart) multiple up3/down3/up3 events; same as before
   - **after several hours** could not figure out!
 
+2025-05-21
+### 14.13.0 updated
+- appcleaner uninstaalled
+- reinstalled with .dmg
+
+### misc
+- key-repeat/delay fast/short
+- boot in safe mode [corrupted-cache](https://karabiner-elements.pqrs.org/docs/help/troubleshooting/allow-button-does-not-appear/)
+hold down shift when reboot
+
+
+
+
+
 ---
 
 -- from readme(Anki-scripts)
->-- if using Dongle (mapped in Karabiner/Hammerspoon)
+-- if using Dongle (mapped in Karabiner/Hammerspoon)
 top-front   ;   z (underline edit/review)
 a           ;   space
 x           ;   2
