@@ -1,0 +1,39 @@
+[source,hammerspoon]
+----
+-- init.lua
+mod = {"cmd", "shift"}
+
+myShortcuts = {  <1>
+    {"1", "Terminal"},
+    {"2", "IntelliJ IDEA"},
+    {"3", "Firefox"},
+    {"4", "Slack"},
+    {"5", "Microsoft Outlook"},
+
+    {"7", "Safari"},
+    {"8", "Cog"},
+    {"9", "Google Chrome"},
+
+    {"`",  "Google Chrome"},
+}
+
+for i,shortcut in ipairs(myShortcuts) do
+    hs.hotkey.bind(mod, shortcut[1], function(). <2>
+        hs.application.launchOrFocus(shortcut[2])
+    end)
+end
+    t:start()
+end
+
+-- this opens the hammerspoon config in TextEdit
+hs.hotkey.bind(mod, "F12", function()
+    RunWithArgs("/usr/bin/open", {"-a", "TextEdit", "init.lua"})
+end)
+function RunWithArgs(executable, args)
+    local t = hs.task.new(executable, 
+    nil,
+    function() return false end,
+    args)
+-----
+<1> set shortcuts
+<2> bind pairs
