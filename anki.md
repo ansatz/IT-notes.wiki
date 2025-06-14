@@ -1,6 +1,8 @@
 ### qa
 
 ### go
+- alphaGo vs lee sedol
+https://yewang.github.io/besogo/
 
 
 ### audio (mango)
