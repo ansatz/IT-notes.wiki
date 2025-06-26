@@ -1,7 +1,7 @@
 
 
 // wiki how-to
-[[Link Text|WikiPage]]
+[ [Link Text|WikiPage] ]
 
 
 
