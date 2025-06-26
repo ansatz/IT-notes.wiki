@@ -2,7 +2,7 @@
 
 // wiki how-to
 [ [Link Text|WikiPage] ]
-
+.. display gh-pages w/o readme
 
 
 //macOS
