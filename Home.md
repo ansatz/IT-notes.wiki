@@ -1,9 +1,19 @@
 
 
 // wiki how-to
+-- link
 [ [Link Text|WikiPage] ]
+[[Link Text|WikiPage#heading-in-lowercase-with-spaces-replaced-by-hyphens]]. Note that the heading text has to be all lowercase. Any uppercase letters will break the link.
+[Link Text](full-URL-of-wiki-page).
+
+-- img 
+![alt text](http://url/to/img.png)
+-- img in repo
+![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
+
 .. display gh-pages w/o readme
 
+https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
 
 //macOS
 - karabiner stopped working with dongle ; Apr-2025
@@ -11,7 +21,7 @@
 - hover activates app/ brings menu to front ; late-2024
    -- somehow fixed around May2025..
    -- broken again late May2025.
-      A solution is full-page all applications (which creates a separate workspace); alt-tab to switch.
+**  A solution is full-page all applications (which creates a separate workspace); alt-tab to switch.
 
 
  
