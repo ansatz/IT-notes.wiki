@@ -50,4 +50,5 @@ jrnl adds entries (current or past), edit, filter, tag, complex searches, star f
 
 #### [tui-todo](https://github.com/martijnspitter/tui-todo)
 
+
 #### [tempesta](https://github.com/x71c9/tempesta)
