@@ -4,7 +4,7 @@ Each line is a single sentence; this helps write concise effective documentation
 
 Lines are space-separated.
 
-This space is for working (simple) solutions only; it serves as a log to track issues, provides reference to avoid costly revision and deal with future issues (parsimony aids creativity).
+This space is for working (simple) solutions only; it serves as a log to track issues, provides reference to avoid costly revision, and deal with future issues (parsimony aids creativity).
 
 #### notation: 
 
