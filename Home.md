@@ -12,6 +12,9 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 #### github wiki how-to
 
+¿¿ how do I launch vim editor ??
+
+
 -- link
 [ [Link Text|WikiPage] ]
 
@@ -27,7 +30,8 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 ![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
 
-.. display gh-pages w/o readme
+:todo: display gh-pages w/o readme
+:todo: editor vim or mark text
 
 :src:
 
