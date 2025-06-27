@@ -1,4 +1,12 @@
-// chromium / ff / safari bookmarks sync
+This browsers used include safari, ff.
+
+- tested\
+zen-browser\
+Floorp\
+
+
+
+
 
 // extensions
 .. go through and put the working ones here
