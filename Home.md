@@ -16,7 +16,7 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 - keyboard shortcut
 
-During editing switch between write preview save-page with vimari (safari extension, vimium-like, slow..).
+During editing need to switch quickly between write,preview, and save-page with vimari (a safari extension, similar to vimium, but slow..).
 
 .. move-right key not working $editor mode\
 .. how do I launch vim editor\
@@ -37,6 +37,9 @@ During editing switch between write preview save-page with vimari (safari extens
 -- img in repo
 
 ![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
+
+- single line-space\
+end line with '\'
 
 :TODO:\
 .. display gh-pages w/o readme\
