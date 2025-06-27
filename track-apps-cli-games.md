@@ -6,6 +6,10 @@ htop\
 lazyjournal --log\
 rclone --bak\
 backupninja\
+[lazy docker](https://github.com/jesseduffield/lazydocker)\
+[counter](https://github.com/pando85/timer)\
+[rperf](https://github.com/opensource-3d-p/rperf)
+
 
 //search\
 reliq -- search html\
