@@ -4,12 +4,18 @@ Browsers covered include safari, ff.
 zen-browser\
 Floorp\
 
-// copy url-title
+// copy url-title\
 -- ff\
 foxytab
 
 -- safari\
 ..looking for solution
+
+// copy-group-of-tabs\
+-- ff\
+
+-- safari\
+
 
 // extensions\
 .. go through and put the working ones here\
