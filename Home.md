@@ -29,9 +29,13 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 .. display gh-pages w/o readme
 
+:src:
+
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
 
-//macOS
+.. kb-shortcuts for gh, switch write preview, save
+
+#### macOS
 
 - karabiner stopped working with dongle ; Apr-2025
 
