@@ -3,3 +3,10 @@ Common tasks such as annotation, linking to, and grouping exist for reading mate
 //annotation\
 .. send to anki from apps such as browser, zotero, calibre\ 
 
+//manage\
+.. zotero set up groups\
+.. it-blogs
+
+
+//revision\
+..anki
