@@ -20,8 +20,11 @@ This space is for working (simple) solutions only; it serves as a log for issues
 [Link Text](full-URL-of-wiki-page).
 
 -- img 
+
 ![alt text](http://url/to/img.png)
+
 -- img in repo
+
 ![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
 
 .. display gh-pages w/o readme
@@ -29,6 +32,7 @@ This space is for working (simple) solutions only; it serves as a log for issues
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
 
 //macOS
+
 - karabiner stopped working with dongle ; Apr-2025
 
 - hover activates app/ brings menu to front ; late-2024
