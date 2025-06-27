@@ -1,4 +1,4 @@
-HP laptop is the main device running ubuntu22.  It has a **major issue**- runs very slowly. 
+HP laptop, running ubuntu22 in an UEFI environment, has a **major issue**- runs very slowly. 
 
 ** major issue **
 ### laptop slows down 
