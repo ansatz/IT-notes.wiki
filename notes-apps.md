@@ -43,8 +43,8 @@ jrnl adds entries (current or past), edit, filter, tag, complex searches, star f
 
 // config\
 ```
-“{​   ​"default_hour"​: 9,​   ​"linewrap"​: 79,​   ​"encrypt"​: ​false​,​   ​"default_minute"​: 0,​   ​"tagsymbols"​: ​"@"​,​   ​"editor"​: ​"nano"​,​   ​"timeformat"​: ​"%Y-%m-%d %H:%M"​,​   ​"highlight"​: ​true​,​   ​"journals"​: {​     ​"default"​: ​"~/Dropbox/journal/work.txt"​,​     ​"diary"​: ​"~/Dropbox/journal/diary.txt"​​   }​ }
-That”
+{​   ​"default_hour"​: 9,​   ​"linewrap"​: 79,​   ​"encrypt"​: ​false​,​   ​"default_minute"​: 0,​   ​"tagsymbols"​: ​"@"​,​   ​"editor"​: ​"nano"​,​   ​"timeformat"​: ​"%Y-%m-%d %H:%M"​,​   ​"highlight"​: ​true​,​   ​"journals"​: {​     ​"default"​: ​"~/Dropbox/journal/work.txt"​,​     ​"diary"​: ​"~/Dropbox/journal/diary.txt"​​   }​ }
+
 ```
 
 
