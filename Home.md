@@ -1,6 +1,6 @@
 #### github wiki doc
 
-Each line, being a single sentence, helps with writing concise effective documentation.
+Each line is a single sentence; this helps write concise effective documentation.
 
 Lines are space-separated.
 
@@ -17,6 +17,8 @@ This space is for working (simple) solutions only; it serves as a log for issues
 #### GitHub keyboard shortcut
 
 During editing switch between write preview save-page with vimari (safari extension, vimium-like, slow..).
+
+.. move-right key not working $editor mode
 
 .. 
 
