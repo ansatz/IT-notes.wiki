@@ -12,16 +12,16 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 #### github wiki how-to
 
-.. how do I launch vim editor
 
-#### GitHub keyboard shortcut
+
+- keyboard shortcut
 
 During editing switch between write preview save-page with vimari (safari extension, vimium-like, slow..).
 
-.. move-right key not working $editor mode
+.. move-right key not working $editor mode\
+.. how do I launch vim editor\
 
-.. 
-
+#### markdown
 
 -- link
 [ [Link Text|WikiPage] ]
@@ -38,14 +38,10 @@ During editing switch between write preview save-page with vimari (safari extens
 
 ![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
 
-:TODO:
-- display gh-pages w/o readme
-- $editor vim or mark text
-- kb shortcuts
-
-
-.. kb-shortcuts for gh, switch write preview, save
-
+:TODO:\
+.. display gh-pages w/o readme\
+.. $editor vim or mark text\
+.. kb shortcuts
 .. footers for source
 
 :src:
