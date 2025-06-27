@@ -10,7 +10,7 @@ In-progress tasks share some similarity with project-notes, but do not try to ca
 
 #### notation: 
 
-.. (todo/in-progress), !! (works), -- item/task, //list|group title
+.. (todo/in-progress), !! (works), -- item/task or comment, //list|group title
 
 #### github wiki how-to
 
