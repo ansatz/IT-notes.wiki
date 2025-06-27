@@ -4,7 +4,12 @@ Browsers covered include safari, ff.
 zen-browser\
 Floorp\
 
+// copy url-title
+-- ff\
+foxytab
 
+-- safari\
+..looking for solution
 
 // extensions\
 .. go through and put the working ones here\
