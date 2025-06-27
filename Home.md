@@ -1,4 +1,4 @@
-#### doc
+#### github wiki doc
 
 Each line, being a single sentence, helps with writing concise effective documentation.
 
@@ -14,8 +14,11 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 .. how do I launch vim editor
 
--- keyboard shortcuts
-- write preview save-page using vimari (safari extension, vimiim-like)
+#### GitHub keyboard shortcut
+
+During editing switch between write preview save-page with vimari (safari extension, vimium-like, slow..).
+
+.. 
 
 
 -- link
