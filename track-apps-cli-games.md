@@ -8,7 +8,9 @@ rclone --bak\
 backupninja\
 [lazy docker](https://github.com/jesseduffield/lazydocker)\
 [counter](https://github.com/pando85/timer)\
-[rperf](https://github.com/opensource-3d-p/rperf)
+[rperf](https://github.com/opensource-3d-p/rperf)\
+[todo-tui](https://github.com/martijnspitter/tui-todo)\
+[bottom](https://github.com/ClementTsang/bottom)\
 
 
 //search\
@@ -23,7 +25,8 @@ tui-todo\
 jrnl\
 
 //lists\
-silvermark.md
+toml can be tagged\
+silvermark.md\
 lubelogger --car\
 
 inadynn --dyndns conf\
@@ -45,7 +48,9 @@ sshs\
 goldendict\
 expenseowl\
 
-
+perkeep\
+inventree\
+nn -- faster ranger\
 //games\
 dwarf fortress\
 elite dangerous\
