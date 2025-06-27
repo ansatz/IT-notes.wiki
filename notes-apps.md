@@ -1,17 +1,12 @@
 //jrnl\
 
-jrnl is portable, searchable, and makes it easy to write down your thoughts; reflect in 3 months.
+jrnl is portable, searchable, and makes it easy to write down your thoughts; reflect in 3 months, identify where time is spent, see your accomplishments.
 
+jrnl adds entries (current or past), edit, filter, tag, complex searches, star for fast lookup, and export.
 
-
-
- perform more complex searches, export your journal, and even star items you want to find more quickly.”
-
-Excerpt From
-Small, Sharp Software Tools
-Brian P. Hogan
-This material may be protected by copyright.
+ 
 ~/.jrnl_config
+
 
 // entry\
 -- add item
