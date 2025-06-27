@@ -1,4 +1,5 @@
-#### [jrnl](https://jrnl.sh/en/stable/)
+#### [jrnl](https://jrnl.sh/en/stable/)\
+[docs](https://jrnl.sh/en/stable/journal-types/)\
 
 jrnl is portable, searchable, and makes it easy to write down your thoughts; reflect in 3 months, identify where time is spent, see your accomplishments.
 
