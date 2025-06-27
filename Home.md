@@ -8,17 +8,15 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 #### notation: 
 
-.. (todo), !! (works), -- item/task, //list|group title
+.. (todo/in-progress), !! (works), -- item/task, //list|group title
 
 #### github wiki how-to
 
-
-
 - keyboard shortcut
 
-During editing need to switch quickly between write,preview, and save-page with vimari (a safari extension, similar to vimium, but slow..).
+During editing switch quickly between write, preview, and save-page with vimari (a safari extension, similar to vimium, but slow..).
 
-.. move-right key not working $editor mode\
+.. navigation move cursor right key not working .. $editor mode\
 .. how do I launch vim editor\
 
 #### markdown
@@ -35,9 +33,8 @@ During editing need to switch quickly between write,preview, and save-page with 
 -- img \
 `![alt text](http://url/to/img.png)`
 
--- img in repo
-
-![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
+-- img in repo\
+`![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)`
 
 - single line-space\
 end line with '\'
