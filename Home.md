@@ -30,8 +30,15 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 ![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)
 
-:todo: display gh-pages w/o readme
-:todo: editor vim or mark text
+:TODO:
+- display gh-pages w/o readme
+- $editor vim or mark text
+- kb shortcuts
+
+
+.. kb-shortcuts for gh, switch write preview, save
+
+.. footers for source
 
 :src:
 
@@ -39,7 +46,7 @@ https://docs.github.com/en/communities/documenting-your-project-with-wikis/editi
 
 [help page](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
 
-.. kb-shortcuts for gh, switch write preview, save
+
 
 #### macOS
 
