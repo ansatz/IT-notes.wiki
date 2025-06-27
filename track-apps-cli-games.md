@@ -1,20 +1,27 @@
 //cli\
 lazyjournal\
 rclone\
-
-atuin --history\
-catacomb --history\
-tealdeer --man alt\
 ctop --container\
 htop\
 lazyjournal --log\
 rclone --bak\
 backupninja\
+
+//search\
+reliq -- search html\
+atuin --history\
+catacomb --history\
+tealdeer --man alt\
+wtf --console dash\
+
+
 tui-todo\
 jrnl\
 
+//lists\
+silvermark.md
 lubelogger --car\
-wtf --console dash\
+
 inadynn --dyndns conf\
 Lapce --editor\
 stress-ng --load gen\
