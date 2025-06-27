@@ -10,7 +10,7 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 .. (todo), !! (works), -- item/task, //list|group title
 
-#### wiki how-to
+#### github wiki how-to
 
 -- link
 [ [Link Text|WikiPage] ]
