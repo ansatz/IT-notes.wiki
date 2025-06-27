@@ -12,7 +12,10 @@ This space is for working (simple) solutions only; it serves as a log for issues
 
 #### github wiki how-to
 
-¿¿ how do I launch vim editor ??
+.. how do I launch vim editor
+
+-- keyboard shortcuts
+- write preview save-page using vimari (safari extension, vimiim-like)
 
 
 -- link
