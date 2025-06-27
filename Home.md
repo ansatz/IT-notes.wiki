@@ -6,6 +6,8 @@ Lines are space-separated.
 
 This space is for working (simple) solutions only; it serves as a log to track issues, provides reference to avoid costly revision, and deal with future issues (parsimony aids creativity).
 
+In-progress tasks share some similarity with project-notes, but do not try to capture workflow, possible solutions, attempts, and references- albeit lightly.
+
 #### notation: 
 
 .. (todo/in-progress), !! (works), -- item/task, //list|group title
