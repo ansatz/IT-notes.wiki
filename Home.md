@@ -4,7 +4,7 @@ Each line, being a single sentence, helps with writing concise effective documen
 
 Lines are space-separated.
 
-This space is for working (simple) solutions only; it serves as a log for issues, provides reference to avoid costly revision and future issues (parsimony aids creativity).
+This space is for working (simple) solutions only; it serves as a log for issues, provides reference to avoid costly revision and deal with future issues (parsimony aids creativity).
 
 // notation: .. (todo), !! (works), -- item/task, //list|group title
 
