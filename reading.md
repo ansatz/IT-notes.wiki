@@ -4,7 +4,9 @@ Common tasks such as annotating, linking, grouping exist across the variety of f
 .. send to anki from browser -- flask
 
 
-//manage\
+//launch\
+.. reopen group of reading materials
+
 
 //link\
 -- file-path of preview.app in Terminal\
