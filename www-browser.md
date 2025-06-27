@@ -16,6 +16,9 @@ foxytab
 
 -- safari\
 
+// clean-url of trackers\
+-- ff\
+clearurls
 
 // extensions\
 .. go through and put the working ones here\
