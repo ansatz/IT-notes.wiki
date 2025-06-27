@@ -12,7 +12,6 @@ Common tasks such as annotating, linking, grouping exist across the variety of f
 `Command+R` (first select the file) -- revealed in Finder\
 `Option+Cmmand+C` (after select the file) -- copies the full path to clipboard
 
-/Users/gobindsingh/macos_workspace_data/BOOKS/ebooks-1/Linux/Prentice_Hall_A_Practical_Guide_to_Linux_Commands_Editors_and_Shell_Programming_2nd.pdf
 
 .. zotero set up groups\
 .. it-blogs\
