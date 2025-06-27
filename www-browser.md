@@ -1,4 +1,4 @@
-This browsers used include safari, ff.
+Browsers covered include safari, ff.
 
 - tested\
 zen-browser\
@@ -6,11 +6,9 @@ Floorp\
 
 
 
-
-
-// extensions
-.. go through and put the working ones here
-.. tempesta cli bkm-manager
+// extensions\
+.. go through and put the working ones here\
+.. tempesta cli bkm-manager\
 .. 
 
 
