@@ -39,9 +39,9 @@ hashrat --chksum\
 megorfs\
 tachorperf\
 sshs\
-count timer\
+[count timer](https://github.com/pando85/timer)\
 
-tempesta\
+[tempesta](https://github.com/x71c9/tempesta?tab=readme-ov-file#add-a-bookmark)\
 goldendict\
 expenseowl\
 
