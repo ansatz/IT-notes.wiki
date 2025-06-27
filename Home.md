@@ -23,16 +23,17 @@ During editing need to switch quickly between write,preview, and save-page with 
 
 #### markdown
 
--- link
-[ [Link Text|WikiPage] ]
+-- link\
+`[[Link Text|WikiPage]]`
 
-[[Link Text|WikiPage#heading-in-lowercase-with-spaces-replaced-by-hyphens]]. Note that the heading text has to be all lowercase. Any uppercase letters will break the link.
+-- link to heading\
+`[[Link Text|WikiPage#heading-in-lowercase-with-spaces-replaced-by-hyphens]]`. Note that the heading text has to be all lowercase. Any uppercase letters will break the link.
 
-[Link Text](full-URL-of-wiki-page).
+-- url link\
+[Link Text](full-URL-of-wiki-page)
 
--- img 
-
-![alt text](http://url/to/img.png)
+-- img \
+`![alt text](http://url/to/img.png)`
 
 -- img in repo
 
