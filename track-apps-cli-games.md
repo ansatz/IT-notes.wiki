@@ -1,4 +1,5 @@
 //cli\
+[rclone](https://github.com/rclone/rclone)\
 lazyjournal\
 rclone\
 ctop --container\
