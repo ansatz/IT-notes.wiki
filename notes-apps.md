@@ -1,19 +1,29 @@
 //jrnl\
+
+jrnl is portable, searchable, and makes it easy to write down your thoughts; reflect in 3 months.
+
+
+
+
+ perform more complex searches, export your journal, and even star items you want to find more quickly.”
+
+Excerpt From
+Small, Sharp Software Tools
+Brian P. Hogan
+This material may be protected by copyright.
 ~/.jrnl_config
 
+// entry\
+-- add item
 
 -- view contents for today\
 `​$ ​​jrnl​​ ​​-on​​ ​​today​`\
-
 -- edit entries\
 `​$ ​​jrnl​​ ​​-on​​ ​​today​ --edit`\
-
-
--- add item last monday
+-- add item last monday\
 `$ jrnl​​ ​​last​​ ​​monday​​ ​​at​​ ​​9am:​​ ​​Meeting​​ ​​with​​ ​​the​​ ​​team.`\
--- view
+-- view\
 `jrnl​​ ​​-on​​ ​​"last monday"`
-
 -- view from start to today\
 `jrnl​​ ​​-until​​ ​​today​`
 
