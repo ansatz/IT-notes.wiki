@@ -60,6 +60,8 @@ edit-to -> click
 Go To -> copy-url
 `calibre calibre 'calibre://view-book/_hex_-43616c696272655f4c696272617279/38/EPUB?open_at=epubcfi(/210/2/4/8/6/4/10/1:0)'`
 
+// copy paste\
+options such as with citation 
 
 <!-- #### [tui-todo](https://github.com/martijnspitter/tui-todo) -->
 
