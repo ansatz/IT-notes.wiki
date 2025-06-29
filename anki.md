@@ -1,4 +1,8 @@
 //sync\
+setup server
+
+// deck->single-page\
+- include img (libra-office)
 
 
 
