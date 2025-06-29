@@ -10,7 +10,7 @@ archive/ is where things are classified (ie books/ music/ pics/ movies/), and it
 . 
 ..
 [3-char]/ directories **current**
-prj/ 
+prj/ have GitHub, due-date, readme... vs some ~/dir-whatever just starting thinking about
 
 backups
 
