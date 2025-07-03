@@ -4,9 +4,9 @@ Each line is a single sentence; this helps write concise effective documentation
 
 Lines are space-separated.
 
-This space is for working (simple) solutions only; it serves as a log to track issues, provides reference to avoid costly revision, and deal with future issues (parsimony aids creativity).
+The issues encountered working across MacBook Pro and Linux machine are logged, and the solutions written down for reference.  These are not full-notes. 
 
-In-progress tasks share some similarity with project-notes, but do not try to capture workflow, possible solutions, attempts, and references- albeit lightly.
+Issues cover hardware, naming-convention, Applications and utilities, and how-to.
 
 #### notation: 
 
