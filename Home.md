@@ -29,6 +29,7 @@ During editing switch quickly between write, preview, and save-page with vimari 
 `[[Link Text|WikiPage#heading-in-lowercase-with-spaces-replaced-by-hyphens]]`. Note that the heading text has to be all lowercase. Any uppercase letters will break the link.
 
 -- url link\
+`[Link Text](full-URL-of-wiki-page)`
 [Link Text](full-URL-of-wiki-page)
 
 -- img \
