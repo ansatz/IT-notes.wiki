@@ -21,7 +21,7 @@ browser
 
 
 #### focus on hover
-__ Applications are used in full-view; simply cmd+tab to switch. __
+_ Applications are used in full-view; simply cmd+tab to switch. _
 
 
 #### fan control
