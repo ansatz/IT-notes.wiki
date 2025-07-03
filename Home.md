@@ -1,4 +1,4 @@
-#### github wiki doc
+#### About this wiki:
 
 Each line is a single sentence; this helps write concise effective documentation.
 
@@ -10,13 +10,12 @@ In-progress tasks share some similarity with project-notes, but do not try to ca
 
 #### notation: 
 
-.. (todo/in-progress), !! (works), -- item/task or comment, //list|group title
+`..` (todo/in-progress), `!!` (works), `--` item/task or comment, `//` list|group title
 
-#### github wiki how-to
-
-- keyboard shortcut
+#### editing: 
 
 During editing switch quickly between write, preview, and save-page with vimari (a safari extension, similar to vimium, but slow..).
+- `f` : links
 
 .. navigation move cursor right key not working .. $editor mode\
 .. how do I launch vim editor\
