@@ -1,25 +1,30 @@
-HP laptop, running ubuntu22 in an UEFI environment, has a **major issue**- runs very slowly. 
+## HP laptop
+ubuntu22 in an UEFI environment, 
 
-** major issue **
-### laptop slows down 
 
-#### how to debug ?
+#### power-issue
+
+This is a **major issue**; causes laptop to run slowly, apps freeze, and are unworkable.
+
+#### debug
 sar, proc, strace
 
-#### power issue ?
+#### checkPower script
+checkPower script
 
 ---
 
-### naming convention
+#### sync 
+Synced with MacBookPro; files in Sync/, applications such as Zotero, Anki, and browsers.
 
-#### workflow
+#### backup 
+Home directory is backed up to ~/backups.
 
-Docker driven, with underlying ubuntu-22 minimal/tracked, for easy re-deployment.
+#### archives
+This includes offline docs, scripts, binaries, repos..
 
-Syncing with mbp, such as Anki or Scrivener.  Usage would be either working on mbp and then switch to laptop, or vice-versa.
 
-Backup and archiving
 
 Sandbox either on ubuntu or through docker.
 
-#### how to test?
+.. how to test?
