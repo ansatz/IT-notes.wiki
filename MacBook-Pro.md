@@ -12,7 +12,7 @@ Copyright (C) 2007 Free Software Foundation, Inc.
 https://itnext.io/upgrading-bash-on-macos-7138bd1066ba
     
 #### karabiner elements dongle
-_Switched to game-mode; keys are captured and mapped in karabiner for anki._
+_Switched to game-mode;_ keys are captured and mapped in karabiner for anki.
 
 
 #### launch programs in workspace-windows
@@ -21,7 +21,7 @@ browser
 
 
 #### focus on hover
-_ Applications are used in full-view; simply cmd+tab to switch. _
+Applications are used in full-view; simply cmd+tab to switch.
 
 
 #### fan control
