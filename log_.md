@@ -30,7 +30,7 @@ tui-todo\
 jrnl\
 
 //lists\
-toml can be tagged\
+[toml](https://toml.io/en/) can be tagged\
 
 libra office https://python-ooo-dev-tools.readthedocs.io/en/latest/index.html
 https://github.com/Amourspirit/python-ooo-dev-tools-gui-win?tab=readme-ov-file
@@ -59,7 +59,10 @@ tachorperf\
 sshs\
 [count timer](https://github.com/pando85/timer)\
 
+#### bkms
+https://github.com/jarun/buku
 [tempesta](https://github.com/x71c9/tempesta?tab=readme-ov-file#add-a-bookmark)\
+
 goldendict\
 expenseowl\
 
