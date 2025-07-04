@@ -60,6 +60,7 @@ Static site generators, like Hugo, can process this TOML front matter and use th
 *   Create links to pages listing content with the same tags.
 
 By adding tags in the TOML front matter, you're making your Markdown document more organized and facilitating content management.
+```
 </details>
 
 libra office https://python-ooo-dev-tools.readthedocs.io/en/latest/index.html
