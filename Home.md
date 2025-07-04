@@ -22,7 +22,7 @@ During editing switch quickly between write, preview, and save-page with vimari 
 
 
 
-#### :todo:\
+#### :todo:
 .. display gh-pages w/o readme\
 .. $editor vim or mark text\
 .. kb shortcuts
