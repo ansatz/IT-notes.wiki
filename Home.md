@@ -1,4 +1,4 @@
-#### About this wiki: [[todo/tasks|Editing Home#:todo:]]
+#### About this wiki: [[todo/tasks|Home#:todo:]]
 
 Each line is a single sentence; this helps write concise effective documentation.
 
