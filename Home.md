@@ -41,7 +41,7 @@ During editing switch quickly between write, preview, and save-page with vimari 
 - single line-space\
 end line with '\'
 
-:TODO:\
+#### :todo:\
 .. display gh-pages w/o readme\
 .. $editor vim or mark text\
 .. kb shortcuts
@@ -52,17 +52,6 @@ end line with '\'
 https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content
 
 [help page](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
-
-
-
-#### macOS
-
-- karabiner stopped working with dongle ; Apr-2025
-
-- hover activates app/ brings menu to front ; late-2024
-   -- somehow fixed around May2025..
-   -- broken again late May2025.
-**  A solution is full-page all applications (which creates a separate workspace); alt-tab to switch.
 
 
  
