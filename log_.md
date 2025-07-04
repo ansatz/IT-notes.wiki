@@ -118,17 +118,51 @@ debian-pkg-week
 source forge-prj-monthh
 
 
-My Text, will end with a list.
-
+- My Text, will end with a list.
+https://michelf.ca/projects/php-markdown/extra/#spe-attr
+converts to html <ul class=error
+```
 - ele 1
 - ele 2
 - {: .error }ele 3
 - ele 4
-
-Apple
+```
+- description list  list itself is defined by a <dl> tag. Terms go into a <dt> and descriptions go into a <dl>.
+Apple, Jul 4, 2025 at 1:53 PM
 :   Pomaceous fruit of plants of the genus Malus in 
     the family Rosaceae.
 
 Orange
 :   The fruit of an evergreen tree of the genus Citrus.
+
+- meotempo time left
+   https://michelf.ca/projects/meotempo/
+
+- add img as shape to libra office https://python-ooo-dev-tools.readthedocs.io/en/latest/odev/part2/chapter08.html#adding-a-graphic-to-a-document-as-a-shape
+
+- MyST https://mystmd.org/guide/frontmatter
+- https://github.com/docopt/docopt python cli usage: vs ?google fire ?
+
+
+- 
+https://stackoverflow.com/questions/18759738/effortless-export-from-github-wiki
+It's a Python 3 script made just to convert a GitHub Wiki to pdf form, using the same styling that GitHub uses, but slightly cleaner.
+
+
+toml
+[[item]]
+  url="url.com"
+
+[[item]]
+  url="s.org"
+  tag:"code"
+
+parse - -> [[ ]]
+if multiline wrap in """ """ and set to misc =
+
+uv add toml-cli
+uv run toml get --toml-path=pyproject.toml project.version
+
+  
+
 
