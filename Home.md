@@ -1,4 +1,6 @@
-#### About this wiki: [[todo/tasks|Home#:todo:]]
+#### About this wiki:\ 
+[[todo/tasks|Home#:todo:]]\
+[[log|log_]]
 
 Each line is a single sentence; this helps write concise effective documentation.
 
