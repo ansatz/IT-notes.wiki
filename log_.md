@@ -31,6 +31,8 @@ jrnl\
 
 //lists\
 [toml](https://toml.io/en/) can be tagged\
+[so gatsby.js graphql frontmatter](https://stackoverflow.com/questions/48674376/gatsbyjs-how-to-use-graphql-to-fetch-markdown-files-and-display-data-on-specific?rq=3)
+
 
 
 <details>
