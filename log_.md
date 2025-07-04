@@ -31,7 +31,7 @@ jrnl\
 
 //lists\
 toml can be tagged\
-silvermark.md\
+[silvermark.md\](https://silverbullet.md/Markdown/Extensions)
 lubelogger --car\
 
 inadynn --dyndns conf\
