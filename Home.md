@@ -6,7 +6,7 @@ Lines are space-separated.
 
 The issues encountered working across MacBook Pro and Linux machine are logged, and the solutions written down for reference.  These are not full-notes. 
 
-Issues cover hardware, naming-convention, Applications and utilities, and how-to.
+Issues relate to 1. devices and sys-design/setup, 2. apps and utils used, 3. dev-code (anki,flask,devops), 4. how-to (syntax, pl,..).  
 
 #### notation: 
 
