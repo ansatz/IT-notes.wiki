@@ -32,6 +32,36 @@ jrnl\
 //lists\
 [toml](https://toml.io/en/) can be tagged\
 
+
+<details>
+<summary>front-matter</summary>
++++
+title = "My Markdown Document"
+tags = ["markdown", "toml", "tags", "metadata"]
++++
+
+# My Document Title
+
+This is the content of my Markdown document.
+```
+
+**Explanation:**
+
+*   `+++`: These lines indicate the start and end of the TOML front matter.
+*   `title = "My Markdown Document"`: This is a key-value pair defining the document's title.
+*   `tags = ["markdown", "toml", "tags", "metadata"]`: This is where you define your tags. The square brackets `[]` indicate an array, and each tag is a string enclosed in double quotes.
+
+**Using Tags:**
+
+Static site generators, like Hugo, can process this TOML front matter and use the tags to, for example:
+
+*   Categorize your content.
+*   Generate lists of related content.
+*   Create links to pages listing content with the same tags.
+
+By adding tags in the TOML front matter, you're making your Markdown document more organized and facilitating content management.
+</details>
+
 libra office https://python-ooo-dev-tools.readthedocs.io/en/latest/index.html
 https://github.com/Amourspirit/python-ooo-dev-tools-gui-win?tab=readme-ov-file
 
