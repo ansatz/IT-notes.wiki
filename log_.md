@@ -31,7 +31,17 @@ jrnl\
 
 //lists\
 toml can be tagged\
-[silvermark.md\](https://silverbullet.md/Markdown/Extensions)
+
+libra office https://python-ooo-dev-tools.readthedocs.io/en/latest/index.html
+https://github.com/Amourspirit/python-ooo-dev-tools-gui-win?tab=readme-ov-file
+
+##### [silvermark.md\](https://silverbullet.md/Markdown/Extensions)\
+based on common-mark, with {Lua-extension} \
+http://127.0.0.1:3000 \
+
+cmd-k ; open/switch page
+
+
 lubelogger --car\
 
 inadynn --dyndns conf\
