@@ -1,4 +1,4 @@
-#### About this wiki:
+#### About this wiki: [[todo/tasks|Editing Home#:todo:]]
 
 Each line is a single sentence; this helps write concise effective documentation.
 
@@ -20,26 +20,7 @@ During editing switch quickly between write, preview, and save-page with vimari 
 .. navigation move cursor right key not working .. $editor mode\
 .. how do I launch vim editor\
 
-#### markdown
 
--- link\
-`[[Link Text|WikiPage]]`
-
--- link to heading\
-`[[Link Text|WikiPage#heading-in-lowercase-with-spaces-replaced-by-hyphens]]`. Note that the heading text has to be all lowercase. Any uppercase letters will break the link.
-
--- url link\
-`[Link Text](full-URL-of-wiki-page)`
-[Link Text](full-URL-of-wiki-page)
-
--- img \
-`![alt text](http://url/to/img.png)`
-
--- img in repo\
-`![alt text](https://github.com/[username]/[reponame]/blob/[branch]/image.jpg?raw=true)`
-
-- single line-space\
-end line with '\'
 
 #### :todo:\
 .. display gh-pages w/o readme\
