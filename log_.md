@@ -116,3 +116,11 @@ kingdom-of-loathing\
 linux-community.de
 debian-pkg-week
 source forge-prj-monthh
+
+
+My Text, will end with a list.
+
+- ele 1
+- ele 2
+- {: .error }ele 3
+- ele 4
