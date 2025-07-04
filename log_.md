@@ -74,6 +74,7 @@ http://127.0.0.1:3000 \
 
 cmd-k ; open/switch page
 
+https://community.silverbullet.md/t/making-a-template-where-all-tags-are-listed-and-clickable/110
 
 lubelogger --car\
 
