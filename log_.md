@@ -67,6 +67,8 @@ By adding tags in the TOML front matter, you're making your Markdown document mo
 
 libra office https://python-ooo-dev-tools.readthedocs.io/en/latest/index.html
 https://github.com/Amourspirit/python-ooo-dev-tools-gui-win?tab=readme-ov-file
+book: https://python-ooo-dev-tools.readthedocs.io/en/latest/odev/index.html
+
 
 ##### [silvermark.md\](https://silverbullet.md/Markdown/Extensions)\
 based on common-mark, with {Lua-extension} \
