@@ -12,7 +12,9 @@ Issues relate to 1. devices and sys-design/setup, 2. apps and utils used, 3. dev
 
 #### notation: 
 
-`..` (todo/in-progress), `!!` (works), `--` item/task or comment, `//` list|group title
+`\\` (todo/start), `..` (todo/in-progress|changelog), `-` (todo/complete|main) \
+`!-` (work/try1), `!--` (work/try2),  `!!` (works) \
+`--` item/task or comment, `//` list|group title
 
 #### editing: 
 
