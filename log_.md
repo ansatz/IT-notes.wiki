@@ -163,6 +163,8 @@ if multiline wrap in """ """ and set to misc =
 uv add toml-cli
 uv run toml get --toml-path=pyproject.toml project.version
 
-  
+- 
+static web framework https://www.dmulholl.com/docs/ark/main/
+python book (Rosa) https://third-bit.com/sdxpy/protocols/
 
 
