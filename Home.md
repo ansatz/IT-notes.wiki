@@ -27,7 +27,7 @@ During editing switch quickly between write, preview, and save-page with vimari 
 
 
 #### :todo:
-.. display gh-pages w/o readme\
+.. display [gh-pages with readme](https://weakish.github.io/dive-into/gh-pages.html)\ 
 .. $editor vim or mark text\
 .. kb shortcuts
 .. footers for source
