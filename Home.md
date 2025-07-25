@@ -1,3 +1,17 @@
+### log
+-- memory - browser links
+
+laptop is running slow  -- leak
+safari: open AppleScript copy right tabs and close right-tabs
+ff: foxy-tab shortcut
+alt+T ; copy url right
+right click close right-tabs 
+
+
+
+ 
+---
+
 #### About this wiki:\ 
 [[todo/tasks|Home#:todo:]]\
 [[log|log_]]
