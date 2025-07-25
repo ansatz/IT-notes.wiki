@@ -13,6 +13,7 @@ sudo powermetrics --samplers smc |grep -i "CPU die temperature"
 
 -- protocols.io
 
+-- jrnl : just for work at accomplish, log-track
 
 
  
