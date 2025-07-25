@@ -1,11 +1,17 @@
 ### log
+"laptop is running slow  -- leak
 -- memory - browser links
 
-laptop is running slow  -- leak
 safari: open AppleScript copy right tabs and close right-tabs
 ff: foxy-tab shortcut
 alt+T ; copy url right
 right click close right-tabs 
+
+-- temperature
+sudo powermetrics --samplers smc |grep -i "CPU die temperature"
+
+
+-- protocols.io
 
 
 
