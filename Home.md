@@ -14,6 +14,11 @@ sudo powermetrics --samplers smc |grep -i "CPU die temperature"
 -- protocols.io
 
 -- jrnl : just for work at accomplish, log-track
+- output html    
+`jrnl --export markdown > my_journal.md`\
+`pandoc my_journal.md -o my_journal.html`
+
+
 
 
  
