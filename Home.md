@@ -1,5 +1,5 @@
 ### log
-"laptop is running slow  -- leak
+#### laptop is running slow  -- leak
 -- memory - browser links
 
 safari: open AppleScript copy right tabs and close right-tabs
@@ -10,9 +10,10 @@ right click close right-tabs
 -- temperature
 sudo powermetrics --samplers smc |grep -i "CPU die temperature"
 
-
+#### lab
 -- protocols.io
 
+#### logging
 -- jrnl : just for work at accomplish, log-track
 - output html    
 `jrnl --export markdown > my_journal.md`\
