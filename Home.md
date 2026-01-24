@@ -1,4 +1,4 @@
-### log
+### [log](.error log)
 #### laptop is running slow  -- leak
 -- memory - browser links
 
