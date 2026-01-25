@@ -1,11 +1,20 @@
 - links
-[[My Wonderful Wiki Page]] -> wiki/My-Wonderful-Wiki-Page
+`[[My Wonderful Wiki Page]] -> wiki/My-Wonderful-Wiki-Page`
 
-[[link text|WikiPage]
+`[[link text|WikiPage]`
 
+
+- display triple-backticks use 4-bt
+To display triple backticks in a fenced code block, wrap them inside quadruple backticks.
+
+````
+```
+Look! You can see my backticks.
+```
+````
 
 - collapse section
-```html
+````html
 <details>
 
 <summary>Tips for collapsed sections</summary>
@@ -16,9 +25,9 @@ You can add text within a collapsed section.
 
 You can add an image or a code block, too.
 
- ```ruby
-    puts "Hello World"
- ```
+```ruby
+   puts "Hello World"
+```
 </details>
 
-```
+````
