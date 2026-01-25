@@ -4,10 +4,26 @@
 |:---|:---:|
 | * | headline |
 | M-RET (org-meta-return) |
+| C-o (open-line) | blank line |
+| ** |  2nd header | 
+| M-RET M-right |
+| Move a subtree up	 | M-up	C-c C-x u |
+| Move a subtree down	 | M-down	C-c C-x d |
+| Demote a subtree	 | S-M-right	C-c C-x r |
+| Promote a subtree	 | S-M-left	C-c C-x l |
+| Demote a headline	 | M-right	C-c C-x <right> |
+| Promote a headline	 | M-left	C-c C-x <left> |
+| Collapse or expand a subtree	TAB	 
+| Collapse or expand everything    S-TAB
+| Move a subtree up	 | M-up	C-c C-x u |
+| Move a subtree down		    | M-down	C-c C-x d |
+| Demote a subtree		    | S-M-right	C-c C-x r |
+| Promote a subtree		    | S-M-left	C-c C-x l |
+| Demote a headline		            | M-right	C-c C-x <right> |
+| Promote a headline		            | M-left	C-c C-x <left> |
+| Collapse or expand a subtree |	TAB |	 
+| Collapse or expand everything |	S-TAB |
 
-C-o (open-line) ; blank line
-** 2nd header 
- M-RET M-right
 
 ~ design
 
