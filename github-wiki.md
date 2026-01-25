@@ -1,7 +1,12 @@
+??Cmd+E ; insert backticks
+
+
+---
 links
 `[[My Wonderful Wiki Page]] -> wiki/My-Wonderful-Wiki-Page`
 
 `[[link text|WikiPage]`
+`[link text](#heading in page)`
 
 ---
 
