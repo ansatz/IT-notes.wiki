@@ -3,6 +3,7 @@
 |:---|:---:|
 | * | headline |
 | M-RET (org-meta-return) |
+
 C-o (open-line) ; blank line
 ** 2nd header 
  M-RET M-right
