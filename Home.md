@@ -44,6 +44,7 @@ Issues relate to 1. devices and sys-design/setup, 2. apps and utils used, 3. dev
 `\\` (todo/start), `..` (todo/in-progress|changelog), `-` (todo/complete|main) \
 `!-` (work/try1), `!--` (work/try2),  `!!` (works) \
 `--` item/task or comment, `//` list|group title
+`CAPS` work-sln
 
 #### editing: 
 
